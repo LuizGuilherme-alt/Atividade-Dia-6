@@ -1,4 +1,4 @@
-*Primeiro Codigo*
+Primeiro Codigo
 -Scanner scanner = new Scanner(System.in);
       
         System.out.print("Digite o tamanho do vetor: ");
@@ -20,7 +20,7 @@
             System.out.print(Y[i] + " ");
         }
 
-     *Segundo Codigo*
+     Segundo Codigo
      - public static boolean existe(int[] vetor, int tamanho, int valor) {
         for (int i = 0; i < tamanho; i++) {
             if (vetor[i] == valor) {
